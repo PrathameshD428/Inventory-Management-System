@@ -1,6 +1,6 @@
-# Inventory Management System
+Inventory Management System
 
-This is an Inventory Management System built in the form of a GUI desktop application developed in ***Java*** using ***MySQL*** as its database.
+This is an Inventory Management System built in the form of a GUI desktop application developed in Java using MySQL as its database.
 The GUI was designed using **Swing** and the database connectivity was managed using **JDBC API**.
 
 
@@ -26,15 +26,12 @@ This application can be used by any small to mid-sized stores to easily maintain
 - Users only need to enter the product code while making a sale and all the relevant details will be retrieved from the database automatically.
 - Maintains a time log of all the users using the application.
 
-## How to download and run the software
+## How to run the software
 
 #### Minimum Requirements: JDK or JRE version 16.
-
-1. Download and unzip the ZIP folder: [InventoryManagement.zip](InventoryManagement.zip)
-2. Download the [SQL dump file](SQL/InventoryDB.sql)
-3. Import the SQL dump file using MySQL Workbench to locally create the sample schema and tables associated with this software.
-4. After the inventory schema has been locally created, you can go ahead and run the JAR file (InventoryManagement.jar) included in the zip folder.
-5. Default credentials for the connection to MySQL database is:
+Import the SQL dump file using MySQL Workbench to locally create the sample schema and tables associated with this software.
+After the inventory schema has been locally created, you can go ahead and run the JAR file (InventoryManagement.jar) included in the zip folder.
+Default credentials for the connection to MySQL database is:
     - Username: root
     - Password: root
   
@@ -51,8 +48,6 @@ This application can be used by any small to mid-sized stores to easily maintain
         ```
 6. Once these credentials match, the JAR file should execute without any issues provided that you have the minimum JRE.
 7. You can log into the application using Username: `root` and Password: `root`.
-
-### Note:
 
 All the project dependencies are available in the [`lib`](lib/) directory.
 
@@ -126,7 +121,7 @@ Stores and shows the administrator a log of all the users that have previously l
 
 ## Technologies Used
 
-The following are the technologies that have been used in the development of this project. All of them are free to use.
+The following are the technologies that have been used in the development of this project.
   - JetBrains IntelliJ IDE
   - Apache NetBeans IDE (for the GUI designer)
   - MySQL Server and Workbench
@@ -138,15 +133,8 @@ The ER diagram for the sample schema that has been used in the application.
 
 ![erdiag](screenshots/ERDiagram.png)
 
-## Source Code
 
-The software code has been divided into four different packages:
-  - Data Access Object (DAO): Contains the data access layer of the software that interacts directly with the database and its tables. Used for retrieval and modification of data.
-  - Data Transfer Object (DTO): Contains the data transfer layer that allows the data to be transferred between the data access layer and the UI layer.
-  - Database: Contains the ConnectionFactory class that retrieves the database connection and verifies user credentials for the application.
-  - User Interface (UI): Contains all the GUI classes making up the interface layer of the software.
 
-Click [here](src/com/inventory/) to skip directly to the source code.
 
 ## Work-in-Progress
 
